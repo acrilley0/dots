@@ -7,8 +7,8 @@ return {
       highlights = {
         background = { bg = 'none' },
         fill = { bg = 'none' },
-        buffer_selected = { bg = 'none', fg = '#fab387' },
-        buffer_visible = { bg = 'none', fg = '#a6adc8' },
+        buffer_selected = { bg = 'none', fg = { attribute = 'fg', highlight = 'Normal' } },
+        buffer_visible  = { bg = 'none', fg = { attribute = 'fg', highlight = 'Comment' } },
         close_button = { bg = 'none' },
         close_button_selected = { bg = 'none' },
         close_button_visible = { bg = 'none' },

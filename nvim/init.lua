@@ -4,28 +4,24 @@ require("config.options")
 require("config.autocmds")
 
 vim.lsp.config("clangd", {
+ cmd = { "clangd", "--fallback-style={BasedOnStyle: LLVM, IndentWidth: 4}" },
   init_options = {
     fallbackFlags = { "-std=c++23" },
   },
 })
 vim.lsp.enable({"clangd"})
 
-vim.cmd("colorscheme gruvbox-material")
-vim.api.nvim_set_hl(0, 'LineNr', { fg = '#bababa' , bold = true })
+vim.cmd("color rose-pine-moon")
+vim.api.nvim_set_hl(0, 'LineNr', { fg = '#eb6f92' , bold = true })
 vim.api.nvim_set_hl(0, 'LineNrAbove', { fg = '#bababa' , bold = true })
 vim.api.nvim_set_hl(0, 'LineNrBelow', { fg = '#bababa' , bold = true })
 
-vim.api.nvim_set_hl(0, "BufferLineFill", { bg = "NONE", ctermbg = "NONE" })
-vim.api.nvim_set_hl(0, "BufferLineBackground", { bg = "NONE", ctermbg = "NONE" })
-vim.api.nvim_set_hl(0, "BufferLineBufferSelected", { bg = "NONE", ctermbg = "NONE" })
-vim.api.nvim_set_hl(0, "BufferLineSeparator", { bg = "NONE", ctermbg = "NONE" })
-vim.api.nvim_set_hl(0, "BufferLineSeparatorSelected", { bg = "NONE", ctermbg = "NONE" })
-
+vim.api.nvim_set_hl(0, "Normal", { bg = "black" })
 -- Keeps the transparency settings of the terminal
-vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
-vim.api.nvim_set_hl(0, "NormalFloat", { bg = "none" })
-vim.api.nvim_set_hl(0, "NormalNC", { bg = "none" }) -- Non-current windows
-vim.api.nvim_set_hl(0, "SignColumn", { bg = "none" })
+-- vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
+-- vim.api.nvim_set_hl(0, "NormalFloat", { bg = "none" })
+-- vim.api.nvim_set_hl(0, "NormalNC", { bg = "none" }) -- Non-current windows
+-- vim.api.nvim_set_hl(0, "SignColumn", { bg = "none" })
 
 vim.diagnostic.config({ virtual_text = true })
 

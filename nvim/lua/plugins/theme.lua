@@ -1,12 +1,7 @@
--- return { "neanias/everforest-nvim" }
 return { 
+  { "neanias/everforest-nvim" },
   { "sainnhe/gruvbox-material" },
-  {
-    "binbandit/achroma.nvim",
-    lazy = false,
-    priority = 1000,
-    config = function()
-      vim.cmd.colorscheme "achroma"
-    end,
-  }
+  { "binbandit/achroma.nvim" },
+  { "rose-pine/neovim" },
+  { "franbach/miramare", }
 }
